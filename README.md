@@ -151,7 +151,10 @@ Configuration sources:
 - `ROLLBAR_ACCESS_TOKEN`
 - `--config` and `--profile`
 - `ROLLBAR_CLI_CONFIG`
-- default config file: `~/.config/rollbar-cli/config.json`
+- Default config file varies per OS:
+  - Linux/Unix: `~/.config/rollbar-cli/config.json`
+  - MacOS: `~/Library/Application Support/rollbar-cli/config.json`
+  - Windows: `%AppData%\rollbar-cli\config.json`
 
 Additional environment overrides:
 
